@@ -15,6 +15,21 @@
 - Compared against Connelly & Ones (2010) meta-analytic benchmarks (did NOT collect their own other-rater data)
 - Did NOT test test-retest reliability
 - Public data and code: https://github.com/SripadaLab/personality_llm_zero_shot
+- OSF supplementary materials: https://osf.io/546ke/
+- Preprint: https://osf.io/preprints/psyarxiv/4zx2k
+- Nature article: https://www.nature.com/articles/s41562-025-02389-x
+- Companion commentary: https://www.nature.com/articles/s41562-025-02397-x
+
+#### What's in the GitHub repo (what to look for when you open it)
+- **Pipeline:** Zero-shot personality scoring — text in → LLM prompt with IPIP-NEO-120 items → trait scores out
+- **7 commercial LLMs used:** Multi-model aggregation across OpenAI (GPT-4 variants), Anthropic (Claude variants), Google (Gemini variants), and Meta (LLaMa) — with deterministic seeding for reproducibility
+- **Personality measure:** IPIP-NEO-120 — 120 items measuring 30 facets across 5 Big Five domains (Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism — 6 facets each)
+- **Two samples:**
+  - Sample 1: Spontaneous streams of thought (people freely writing/talking about whatever comes to mind)
+  - Sample 2: Daily video diaries (people describing their day, transcribed to text)
+- **Data files should contain:** Raw self-report questionnaire scores, LLM-generated scores per model, outcome variables (daily behaviors, mental health measures)
+- **Code files:** R scripts (psychometrics_code.R, validation_code.R) and Jupyter notebooks showing how each LLM was run and results analyzed
+- **Note:** Full text transcripts are NOT shared publicly (need to contact authors) — but the scored data IS available
 
 ### Mentor's Project (Extension of Wright)
 - Built an app: free-text/audio personality description → local open-source LLMs → 100 Nuances scores
